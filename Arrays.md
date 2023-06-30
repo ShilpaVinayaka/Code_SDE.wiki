@@ -2,7 +2,7 @@ Welcome to the Code_SDE wiki!
 
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-329767b1-7fff-9739-57f2-68d2b0560b11"><div dir="ltr" style="margin-left:0pt;" align="left">
+<!--StartFragment--><p style="font-weight:normal;" id="docs-internal-guid-329767b1-7fff-9739-57f2-68d2b0560b11"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Difficulty level | Question | Date
 -- | -- | -- |
@@ -24,6 +24,6 @@ Medium | Largest number formed from an array \| Arrange given numbers to form th
 Medium | Find the length largest subarray with 0 sum Link | 22/03/23
 Medium | Swapping pairs make sum equal \| Find a pair of elements which makes sum of two arrays same Link | 23/03/23
 
-</div></b><!--EndFragment-->
+</div></p><!--EndFragment-->
 </body>
 </html>
